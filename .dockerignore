@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+tests/
+build/
+dist/
+.venv/
+.git/
+*.avlt
+*.vault
+*.recover.json*

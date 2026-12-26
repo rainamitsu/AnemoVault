@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "anemovault"
+version = "0.7.0"
+description = "Zero-Knowledge Encrypted Vault, Built-in Media Player, PDF Reader, Global P2P & Recovery Suite"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = [
+    "cryptography>=41.0.0",
+    "pillow>=10.0.0",
+    "pypdfium2>=4.0.0",
+    "pywebview>=5.0.0",
+]
+
+[project.optional-dependencies]
+archives = ["pyzipper>=0.3.6", "rarfile>=4.1", "py7zr>=0.20.0"]
+full = [
+    "pyzipper>=0.3.6",
+    "rarfile>=4.1",
+    "py7zr>=0.20.0",
+]
+
+[project.scripts]
+anemovault = "anemo_vault.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["anemo_vault*"]
+
+[tool.setuptools.package-data]
+anemo_vault = ["gui/web/*"]

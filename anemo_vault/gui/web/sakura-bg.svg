@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" fill="none">
+  <defs>
+    <radialGradient id="glowTopRight" cx="85%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#ff6b9d" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#bd3d74" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#211017" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowBottomLeft" cx="15%" cy="88%" r="50%">
+      <stop offset="0%" stop-color="#ff8fb3" stop-opacity="0.18"/>
+      <stop offset="65%" stop-color="#9e305f" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#211017" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="petalGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffd6e7"/>
+      <stop offset="100%" stop-color="#ff7aa8"/>
+    </linearGradient>
+    <linearGradient id="branchGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5e2a3f" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#8b3d5c" stop-opacity="0.25"/>
+    </linearGradient>
+    <g id="sakura-flower">
+      <path d="M0 -34 C10 -32 16 -20 12 -8 C4 -2 -4 -2 -12 -8 C-16 -20 -10 -32 -3 -26 L0 -20 L3 -26 C-1 -31 0 -34 0 -34 Z" fill="url(#petalGrad)"/>
+      <path d="M0 -34 C10 -32 16 -20 12 -8 C4 -2 -4 -2 -12 -8 C-16 -20 -10 -32 -3 -26 L0 -20 L3 -26 Z" transform="rotate(72)" fill="url(#petalGrad)"/>
+      <path d="M0 -34 C10 -32 16 -20 12 -8 C4 -2 -4 -2 -12 -8 C-16 -20 -10 -32 -3 -26 L0 -20 L3 -26 Z" transform="rotate(144)" fill="url(#petalGrad)"/>
+      <path d="M0 -34 C10 -32 16 -20 12 -8 C4 -2 -4 -2 -12 -8 C-16 -20 -10 -32 -3 -26 L0 -20 L3 -26 Z" transform="rotate(216)" fill="url(#petalGrad)"/>
+      <path d="M0 -34 C10 -32 16 -20 12 -8 C4 -2 -4 -2 -12 -8 C-16 -20 -10 -32 -3 -26 L0 -20 L3 -26 Z" transform="rotate(288)" fill="url(#petalGrad)"/>
+      <circle cx="0" cy="0" r="6" fill="#ff3e7f" opacity="0.75"/>
+      <circle cx="0" cy="0" r="3" fill="#ffe89c" opacity="0.9"/>
+    </g>
+    <path id="loose-petal" d="M0 -14 C7 -11 10 -3 7 6 C4 12 -4 12 -7 6 C-10 -3 -7 -11 -2 -9 L0 -5 L2 -9 Z" fill="url(#petalGrad)"/>
+  </defs>
+
+  <rect width="1440" height="900" fill="url(#glowTopRight)"/>
+  <rect width="1440" height="900" fill="url(#glowBottomLeft)"/>
+
+  <!-- Top-right Cherry Blossom Branch -->
+  <g opacity="0.28">
+    <path d="M1455 30 C1340 85 1230 130 1075 142 C1000 148 935 170 885 198" stroke="url(#branchGrad)" stroke-width="7" stroke-linecap="round"/>
+    <path d="M1260 112 C1215 72 1175 48 1125 32" stroke="url(#branchGrad)" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M1145 138 C1100 185 1065 215 1015 232" stroke="url(#branchGrad)" stroke-width="4" stroke-linecap="round"/>
+    <path d="M1370 68 C1345 125 1310 175 1250 212" stroke="url(#branchGrad)" stroke-width="4" stroke-linecap="round"/>
+    <use href="#sakura-flower" transform="translate(1345,78) scale(1.25) rotate(15)"/>
+    <use href="#sakura-flower" transform="translate(1255,115) scale(1.05) rotate(-18)"/>
+    <use href="#sakura-flower" transform="translate(1155,44) scale(0.92) rotate(32)"/>
+    <use href="#sakura-flower" transform="translate(1075,142) scale(1.1) rotate(8)"/>
+    <use href="#sakura-flower" transform="translate(1015,228) scale(0.84) rotate(-25)"/>
+    <use href="#sakura-flower" transform="translate(890,196) scale(0.76) rotate(42)"/>
+    <use href="#sakura-flower" transform="translate(1265,208) scale(0.88) rotate(-12)"/>
+    <use href="#sakura-flower" transform="translate(1405,135) scale(0.96) rotate(22)"/>
+  </g>
+
+  <!-- Bottom-left Cherry Blossom Branch -->
+  <g opacity="0.24">
+    <path d="M-20 865 C85 815 190 770 325 758 C410 750 475 725 530 695" stroke="url(#branchGrad)" stroke-width="7" stroke-linecap="round"/>
+    <path d="M145 792 C185 835 230 865 280 882" stroke="url(#branchGrad)" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M265 762 C305 710 345 675 395 655" stroke="url(#branchGrad)" stroke-width="4" stroke-linecap="round"/>
+    <use href="#sakura-flower" transform="translate(80,822) scale(1.2) rotate(-14)"/>
+    <use href="#sakura-flower" transform="translate(185,780) scale(1.0) rotate(24)"/>
+    <use href="#sakura-flower" transform="translate(278,872) scale(0.88) rotate(-32)"/>
+    <use href="#sakura-flower" transform="translate(335,754) scale(1.08) rotate(12)"/>
+    <use href="#sakura-flower" transform="translate(392,658) scale(0.85) rotate(-10)"/>
+    <use href="#sakura-flower" transform="translate(522,698) scale(0.78) rotate(35)"/>
+  </g>
+
+  <!-- Soft Ambient Floating Petals -->
+  <g opacity="0.22">
+    <use href="#loose-petal" transform="translate(760,120) scale(1.1) rotate(35)"/>
+    <use href="#loose-petal" transform="translate(640,260) scale(0.85) rotate(-25)"/>
+    <use href="#loose-petal" transform="translate(970,380) scale(0.95) rotate(58)"/>
+    <use href="#loose-petal" transform="translate(1190,460) scale(1.15) rotate(-42)"/>
+    <use href="#loose-petal" transform="translate(520,510) scale(0.9) rotate(22)"/>
+    <use href="#loose-petal" transform="translate(830,660) scale(1.05) rotate(-55)"/>
+    <use href="#loose-petal" transform="translate(1110,760) scale(0.92) rotate(18)"/>
+    <use href="#loose-petal" transform="translate(260,310) scale(0.82) rotate(48)"/>
+    <use href="#loose-petal" transform="translate(410,165) scale(0.95) rotate(-15)"/>
+  </g>
+</svg>

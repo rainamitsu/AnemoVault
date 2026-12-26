@@ -1,0 +1,51 @@
+name: CI
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python-version: ["3.10", "3.12"]
+
+    runs-on: ${{ matrix.os }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e .
+
+      - name: Check web frontend JS syntax
+        run: node --check anemo_vault/gui/web/app.js
+
+      - name: Run self-test suite
+        run: python run.py --selftest
+
+      - name: Run selftest module directly
+        run: python -m anemo_vault.selftest
+
+      - name: Run unit tests
+        run: python -m unittest tests/test_suite.py
+
+      - name: Verify non-editable package install
+        run: |
+          pip install --no-deps --force-reinstall .
+          python -c "from pathlib import Path; import anemo_vault; web = Path(anemo_vault.__file__).resolve().parent / 'gui' / 'web'; assert (web / 'index.html').is_file() and (web / 'app.js').is_file()"

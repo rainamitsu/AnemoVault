@@ -1,0 +1,37 @@
+# Build artifacts & compiled executables (distribute .exe via GitHub Releases)
+build/
+dist/
+*.exe
+*.egg-info/
+*.egg
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+
+# User vaults, recovery state & local runtime settings
+*.avlt
+*.vault
+anemo_vault_settings.json
+*.log
+*.recover.json*
+.anemo_vault_*.json
+
+# Certificates & private keys
+*.pfx
+*.p12
+*.key
+*.pem
+
+# IDE & OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

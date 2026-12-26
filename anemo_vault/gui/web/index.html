@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AnemoVault</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-theme="dark">
+  <div id="app-shell">
+    <!-- Decorative Drifting Sakura Petals (Active only in Sakura theme) -->
+    <div class="sakura-petals" aria-hidden="true">
+      <span class="petal p1"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c5 2.5 8 8 6 14-2 4.5-6 6-6 6s-4-1.5-6-6c-2-6 1-11.5 6-14Z"/></svg></span>
+      <span class="petal p2"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c5 2.5 8 8 6 14-2 4.5-6 6-6 6s-4-1.5-6-6c-2-6 1-11.5 6-14Z"/></svg></span>
+      <span class="petal p3"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c5 2.5 8 8 6 14-2 4.5-6 6-6 6s-4-1.5-6-6c-2-6 1-11.5 6-14Z"/></svg></span>
+      <span class="petal p4"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c5 2.5 8 8 6 14-2 4.5-6 6-6 6s-4-1.5-6-6c-2-6 1-11.5 6-14Z"/></svg></span>
+      <span class="petal p5"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c5 2.5 8 8 6 14-2 4.5-6 6-6 6s-4-1.5-6-6c-2-6 1-11.5 6-14Z"/></svg></span>
+      <span class="petal p6"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c5 2.5 8 8 6 14-2 4.5-6 6-6 6s-4-1.5-6-6c-2-6 1-11.5 6-14Z"/></svg></span>
+      <span class="petal p7"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c5 2.5 8 8 6 14-2 4.5-6 6-6 6s-4-1.5-6-6c-2-6 1-11.5 6-14Z"/></svg></span>
+      <span class="petal p8"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c5 2.5 8 8 6 14-2 4.5-6 6-6 6s-4-1.5-6-6c-2-6 1-11.5 6-14Z"/></svg></span>
+    </div>
+
+    <!-- Decorative Purple Lunar Sky (Active only in Purple Lunar theme) -->
+    <div class="lunar-sky" aria-hidden="true">
+      <span class="lunar-cloud c1"><svg viewBox="0 0 240 80" fill="currentColor"><path d="M36 66h168a22 22 0 0 0 2-44 34 34 0 0 0-64-12 28 28 0 0 0-48 8A26 26 0 0 0 54 32a20 20 0 0 0-18 34Z"/></svg></span>
+      <span class="lunar-cloud c2"><svg viewBox="0 0 280 90" fill="currentColor"><path d="M40 76h200a24 24 0 0 0 4-48 40 40 0 0 0-76-14 30 30 0 0 0-52 6 32 32 0 0 0-58 18 20 20 0 0 0-18 38Z"/></svg></span>
+      <span class="lunar-cloud c3"><svg viewBox="0 0 220 74" fill="currentColor"><path d="M32 62h156a20 20 0 0 0 2-40 30 30 0 0 0-58-10 26 26 0 0 0-44 10 24 24 0 0 0-56 40Z"/></svg></span>
+      <span class="lunar-cloud c4"><svg viewBox="0 0 300 96" fill="currentColor"><path d="M42 82h216a24 24 0 0 0 4-48 42 42 0 0 0-80-16 34 34 0 0 0-58 8 34 34 0 0 0-64 18 22 22 0 0 0-18 38Z"/></svg></span>
+      <span class="lunar-cloud c5"><svg viewBox="0 0 200 68" fill="currentColor"><path d="M28 56h144a18 18 0 0 0 2-36 28 28 0 0 0-54-8 24 24 0 0 0-42 8 22 22 0 0 0-50 36Z"/></svg></span>
+      <span class="lunar-star s1"></span>
+      <span class="lunar-star s2"></span>
+      <span class="lunar-star s3"></span>
+      <span class="lunar-star s4"></span>
+      <span class="lunar-star s5"></span>
+      <span class="lunar-star s6"></span>
+    </div>
+
+    <!-- Decorative Bozkır Steppe Wind Motes (Active only in Bozkır theme) -->
+    <div class="bozkir-wind" aria-hidden="true">
+      <span class="mote m1"></span>
+      <span class="mote m2"></span>
+      <span class="mote m3"></span>
+      <span class="mote m4"></span>
+      <span class="mote m5"></span>
+      <span class="mote m6"></span>
+      <span class="mote m7"></span>
+      <span class="mote m8"></span>
+    </div>
+
+    <!-- Persistent Collapsible Left Sidebar -->
+    <aside id="sidebar" aria-label="Sidebar Navigation">
+      <div class="sb-header">
+        <button class="sb-brand" id="brand-home" type="button" title="AnemoVault">
+          <span class="brand-logo" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2.5 4.5 5.8v5.9c0 4.9 3.2 9.4 7.5 10.8 4.3-1.4 7.5-5.9 7.5-10.8V5.8L12 2.5Z"/>
+              <circle cx="12" cy="11" r="2.2"/>
+              <path d="M12 13.2v3"/>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name">AnemoVault</span>
+            <span class="brand-ver" id="brand-ver">v0.7</span>
+          </span>
+        </button>
+        <button class="icon-btn sb-collapse-btn" id="sidebar-toggle" type="button" title="Toggle Sidebar" aria-label="Toggle Sidebar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="4" width="18" height="16" rx="3"/>
+            <path d="M9 4v16"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="sb-section">
+        <div class="sb-nav">
+          <button class="sb-nav-item active" data-nav="home" id="nav-home" type="button"></button>
+          <button class="sb-nav-item" data-nav="vault_mgr" id="nav-mgr" type="button"></button>
+          <button class="sb-nav-item" data-nav="p2p" id="nav-p2p" type="button"></button>
+          <button class="sb-nav-item" data-nav="recovery" id="nav-recovery" type="button"></button>
+        </div>
+      </div>
+
+      <div class="sb-sessions-wrap">
+        <div class="sb-section-head">
+          <span class="sb-section-title" id="sb-sessions-lbl">ACTIVE VAULTS</span>
+          <div style="display:flex; align-items:center; gap:3px;">
+            <button class="icon-btn icon-btn-xs hidden" id="sb-lock-all" type="button" title="Lock All Vaults">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="4" y="11" width="16" height="10" rx="2.5"/><path d="M8 11V7.5a4 4 0 0 1 8 0V11"/>
+              </svg>
+            </button>
+            <button class="icon-btn icon-btn-xs" id="sb-quick-open" type="button" title="Open Vault">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 5v14M5 12h14"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+        <div id="sidebar-sessions" class="sb-sessions"></div>
+      </div>
+
+      <div class="sb-footer">
+        <div class="sb-tools-row">
+          <button class="sb-tool-btn" id="sb-tool-hash" type="button"></button>
+          <button class="sb-tool-btn" id="sb-tool-stego" type="button"></button>
+          <button class="sb-tool-btn" id="sb-tool-diag" type="button"></button>
+        </div>
+
+        <div class="sb-status-bar">
+          <div class="sb-ram" id="sb-ram-box" title="Memory Usage">
+            <span class="ram-dot"></span>
+            <span class="sb-hide-collapsed" id="sb-ram-text">RAM --</span>
+          </div>
+          <div class="sb-theme-dots" role="group" aria-label="Quick Theme Switcher">
+            <button class="theme-dot" data-qtheme="dark" type="button" title="Dark"></button>
+            <button class="theme-dot" data-qtheme="light" type="button" title="Light"></button>
+            <button class="theme-dot" data-qtheme="hacker" type="button" title="Retro Hacker"></button>
+            <button class="theme-dot" data-qtheme="sakura" type="button" title="Sakura"></button>
+            <button class="theme-dot" data-qtheme="lunar" type="button" title="Tsukimi"></button>
+            <button class="theme-dot" data-qtheme="bozkir" type="button" title="Bozkır"></button>
+          </div>
+        </div>
+
+        <button class="sb-nav-item sb-settings-btn" data-nav="settings" id="nav-settings" type="button"></button>
+      </div>
+    </aside>
+
+    <!-- Main Right Column -->
+    <div id="main-column">
+      <div id="tab-strip" class="tab-strip" role="tablist" aria-label="Open Tabs"></div>
+      <header id="context-header">
+        <div class="ctx-nav-btns">
+          <button class="icon-btn icon-btn-xs" id="hdr-nav-back" type="button" disabled title="Back (Alt+← / Mouse4)">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+          </button>
+          <button class="icon-btn icon-btn-xs" id="hdr-nav-fwd" type="button" disabled title="Forward (Alt+→ / Mouse5)">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+          </button>
+        </div>
+        <div id="ctx-left" class="ctx-left"></div>
+        <div id="ctx-right" class="ctx-right"></div>
+        <button class="btn btn-sm btn-danger hidden" id="hdr-panic" type="button"></button>
+      </header>
+      <div id="wv2-banner" class="wv2-banner hidden" role="status"></div>
+      <main id="workspace"></main>
+    </div>
+  </div>
+  <div id="bg-media-host" class="bg-media-host" aria-hidden="true"></div>
+
+  <!-- Drag & Drop Overlay -->
+  <div id="drop-overlay" class="drop-overlay hidden">
+    <div class="drop-card">
+      <div class="drop-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 3v12m0 0-4-4m4 4 4-4"/>
+          <path d="M4 15v2a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3v-2"/>
+        </svg>
+      </div>
+      <div id="drop-title" class="drop-title">Drop files or vaults here</div>
+      <div id="drop-sub" class="drop-sub">Encrypt files into a new vault or unlock an existing archive</div>
+    </div>
+  </div>
+
+  <div id="ctx-menu" class="ctx-menu hidden"></div>
+  <div id="modal-root" class="modal-root hidden"></div>
+  <div id="toast-root" class="toast-root" role="status" aria-live="polite"></div>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

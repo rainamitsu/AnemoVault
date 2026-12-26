@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" fill="none">
+  <defs>
+    <linearGradient id="steppeSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f0d0c" stop-opacity="0"/>
+      <stop offset="46%" stop-color="#1c1510" stop-opacity="0.06"/>
+      <stop offset="74%" stop-color="#362417" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#52351f" stop-opacity="0.26"/>
+    </linearGradient>
+    <radialGradient id="sunsetGlow" cx="72%" cy="62%" r="48%">
+      <stop offset="0%" stop-color="#e6a24c" stop-opacity="0.34"/>
+      <stop offset="45%" stop-color="#9e5a28" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#120f0c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="turqTopMist" cx="18%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#2bb5a8" stop-opacity="0.11"/>
+      <stop offset="60%" stop-color="#154745" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#120f0c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mountFar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2e231c" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#17120e" stop-opacity="0.92"/>
+    </linearGradient>
+    <linearGradient id="steppeMid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#241b13"/>
+      <stop offset="100%" stop-color="#14100c"/>
+    </linearGradient>
+    <linearGradient id="steppeNear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#18130e"/>
+      <stop offset="100%" stop-color="#0d0a08"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Dusk Steppe Sky -->
+  <rect width="1440" height="900" fill="url(#steppeSky)"/>
+  <rect width="1440" height="900" fill="url(#turqTopMist)"/>
+  <rect width="1440" height="900" fill="url(#sunsetGlow)"/>
+
+  <!-- Subtle Crescent & Evening Stars -->
+  <g transform="translate(1152, 168)" opacity="0.82">
+    <path d="M18 -34 A36 36 0 1 0 38 26 A28 28 0 1 1 18 -34 Z" fill="#f3d8a3"/>
+    <path d="M44 -14 l2.4 6.6 6.6 2.4-6.6 2.4-2.4 6.6-2.4-6.6-6.6-2.4 6.6-2.4z" fill="#f3d8a3" opacity="0.9"/>
+  </g>
+  <g fill="#f5e6c8">
+    <circle cx="148" cy="112" r="1.2" opacity="0.45"/>
+    <circle cx="290" cy="76" r="1.0" opacity="0.34"/>
+    <circle cx="426" cy="158" r="1.3" opacity="0.4"/>
+    <circle cx="614" cy="94" r="1.1" opacity="0.38"/>
+    <circle cx="776" cy="138" r="1.2" opacity="0.35"/>
+    <circle cx="942" cy="88" r="1.0" opacity="0.42"/>
+    <circle cx="1044" cy="212" r="1.1" opacity="0.32"/>
+    <circle cx="1312" cy="118" r="1.3" opacity="0.4"/>
+    <circle cx="1368" cy="244" r="0.9" opacity="0.28"/>
+  </g>
+
+  <!-- Distant Altai / Tengri Mountain Silhouette -->
+  <path d="M0 612 L118 548 L226 576 L354 504 L478 566 L596 520 L712 580 L842 512 L964 568 L1088 534 L1214 584 L1326 544 L1440 594 L1440 900 L0 900 Z" fill="url(#mountFar)"/>
+
+  <!-- Sweeping Central Asian Steppe Hills -->
+  <path d="M0 668 C190 622 390 638 610 676 C830 714 1030 618 1245 642 C1330 652 1392 666 1440 678 L1440 900 L0 900 Z" fill="url(#steppeMid)"/>
+  <path d="M0 742 C240 704 490 752 760 738 C1020 724 1230 694 1440 726 L1440 900 L0 900 Z" fill="url(#steppeNear)"/>
+
+  <!-- Distant Otağ (Yurt) Silhouette on Ridge -->
+  <g transform="translate(1062, 624)" opacity="0.9">
+    <!-- Subtle Warm Glow from Yurt Doorway -->
+    <ellipse cx="0" cy="24" rx="26" ry="10" fill="#e6a24c" opacity="0.22"/>
+    <!-- Yurt Walls & Dome -->
+    <path d="M-38 24 L-38 6 C-38 -12 -18 -24 0 -27 C18 -24 38 -12 38 6 L38 24 Z" fill="#17110d" stroke="#5b432d" stroke-opacity="0.55" stroke-width="1.2"/>
+    <!-- Crown (Tündük) -->
+    <rect x="-8" y="-31" width="16" height="5" rx="2" fill="#17110d" stroke="#7d5c3b" stroke-opacity="0.55" stroke-width="1"/>
+    <!-- Warm Door -->
+    <rect x="-6" y="7" width="12" height="17" rx="1.5" fill="#e6a24c" opacity="0.52"/>
+    <!-- Soft Smoke Wisp -->
+    <path d="M0 -32 C-6 -46 8 -58 2 -74 C-4 -86 6 -98 14 -110" stroke="#c8a77e" stroke-opacity="0.18" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

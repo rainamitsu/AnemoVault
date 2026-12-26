@@ -1,0 +1,15 @@
+services:
+  anemovault-relay:
+    build: .
+    container_name: anemovault-p2p-relay
+    restart: unless-stopped
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    ports:
+      - "47891:47891"
+    environment:
+      - PYTHONUNBUFFERED=1
+      - AV_RELAY_AUTH_TOKEN=${AV_RELAY_AUTH_TOKEN:-}
