@@ -4,6 +4,12 @@
 
 **Language / Dil:** [English](#overview) · [Türkçe](#türkçe-dokümantasyon)
 
+## Demo
+
+*Creating a `.avlt` vault with a generated password, adding files with secure delete and RAM preview, embedding the vault into an MP4 carrier, playing the MP4 normally, then unlocking the same MP4 as a vault inside AnemoVault:*
+
+https://github.com/user-attachments/assets/3653f991-4dda-470d-a25d-513819c42570
+
 ---
 
 ## Overview
@@ -206,7 +212,7 @@ AnemoVault/
 
 ## Türkçe Dokümantasyon
 
-[↑ English](#anemovault)
+[↑ English](#anemovault) · [Demo Videosu ↑](#demo)
 
 ### Genel Bakış
 
